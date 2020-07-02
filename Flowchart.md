@@ -1,1 +1,1 @@
-[[images/pipeline_flowchart.png]]
+[[images/prototype_flowchart.png]]
